@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram Thumbnail Extractor</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>📸 Instagram Thumbnail Extractor</h1>
+            <p>Extrae fácilmente las imágenes thumbnail de publicaciones de Instagram</p>
+        </header>
+
+        <main>
+            <div class="input-section">
+                <div class="input-group">
+                    <label for="instagram-url">URL de Instagram:</label>
+                    <input 
+                        type="url" 
+                        id="instagram-url" 
+                        placeholder="https://www.instagram.com/p/..." 
+                        class="url-input"
+                    >
+                </div>
+                <button id="extract-btn" class="extract-button">
+                    <span class="button-text">Extraer Thumbnail</span>
+                    <span class="loading-spinner" style="display: none;">⏳</span>
+                </button>
+            </div>
+
+            <div class="result-section" id="result-section" style="display: none;">
+                <h3>Resultado:</h3>
+                <div class="thumbnail-container">
+                    <img id="thumbnail-image" alt="Instagram Thumbnail" class="thumbnail-image">
+                    <div class="thumbnail-info">
+                        <p><strong>URL de la imagen:</strong></p>
+                        <input type="text" id="thumbnail-url" readonly class="url-output">
+                        <button id="copy-url-btn" class="copy-button">Copiar URL</button>
+                        <button id="download-btn" class="download-button">Descargar Imagen</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="error-section" id="error-section" style="display: none;">
+                <div class="error-message">
+                    <h3>❌ Error</h3>
+                    <p id="error-text"></p>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <h3>ℹ️ Información</h3>
+                <ul>
+                    <li>Pega la URL completa de una publicación de Instagram</li>
+                    <li>Funciona con posts, reels y stories públicos</li>
+                    <li>La imagen se extraerá automáticamente del HTML de Instagram</li>
+                    <li>Puedes copiar la URL o descargar la imagen directamente</li>
+                </ul>
+            </div>
+        </main>
+
+        <footer>
+            <p>Desarrollado para extraer thumbnails de Instagram de forma sencilla</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

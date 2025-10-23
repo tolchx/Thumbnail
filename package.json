@@ -1,0 +1,32 @@
+{
+  "name": "instagram-thumbnail-extractor",
+  "version": "1.0.0",
+  "description": "Extractor de thumbnails de Instagram con interfaz web y servidor proxy",
+  "main": "proxy-server.js",
+  "scripts": {
+    "start": "node proxy-server.js",
+    "dev": "nodemon proxy-server.js",
+    "install-deps": "npm install"
+  },
+  "keywords": [
+    "instagram",
+    "thumbnail",
+    "extractor",
+    "scraping",
+    "proxy",
+    "cors"
+  ],
+  "author": "Tolch Design",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "node-fetch": "^2.6.7"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
